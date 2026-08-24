@@ -1,0 +1,36 @@
+# Incubator Infrastructure Domain Inventory
+# Tracks domains, hosting, and services for renewal and management.
+
+domains:
+  - name: dashdevs.org
+    services:
+      - domain
+      - cloudflare
+  - name: dashincubator.app
+    services:
+      - domain
+      - hosting
+  - name: dashevo.io
+    services:
+      - domain
+      - hosting
+  - name: dashmachine.net
+    services:
+      - domain
+      - hosting
+  - name: discuss.dashdevs.org
+    services:
+      - hosting
+    notes: "Now redundant?"
+  - name: DashPlatform Landing Page
+    services:
+      - domain
+      - hosting
+  - name: DashPayJS Onboarding
+    services:
+      - domain
+      - hosting
+  - name: DashDapps
+    services:
+      - domain
+      - hosting
